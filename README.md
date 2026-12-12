@@ -128,7 +128,7 @@ COSMOS is an artistic, interactive visualization inspired by astronomy. Distance
 
 ## Links
 
-- **Live website:** https://sunward-worlds-atlas.lovable.app
+- **Live website:** https://cosmos-universe-explorer-nylbertvo.vercel.app
 - **Source code:** https://github.com/NylbertVO/Cosmos
 
 ## License
