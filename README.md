@@ -9,7 +9,7 @@
 
 An immersive, interactive journey through deep space.
 
-[**Visit the live experience →**](https://cosmos-universe-explorer-nylbertvo.vercel.app)
+[**Visit the live experience →**](https://cosmos-universe-explorer-one.vercel.app/)
 
 <br/>
 
