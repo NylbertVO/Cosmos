@@ -9,7 +9,7 @@
 
 An immersive, interactive journey through deep space.
 
-[**Visit the live experience →**](https://sunward-worlds-atlas.lovable.app)
+[**Visit the live experience →**](https://cosmos-universe-explorer-nylbertvo.vercel.app)
 
 <br/>
 
@@ -18,6 +18,7 @@ An immersive, interactive journey through deep space.
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-000000?style=flat-square&logo=vite&logoColor=white)
 ![TanStack](https://img.shields.io/badge/TanStack-000000?style=flat-square&logo=reactquery&logoColor=white)
+![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 </div>
 
