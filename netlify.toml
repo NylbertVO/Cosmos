@@ -1,0 +1,7 @@
+# Netlify build configuration for this TanStack Start app.
+# Nitro detects the Netlify environment during `vite build` and uses its
+# Netlify preset: static client assets go to dist/ and the SSR server
+# function to .netlify/functions-internal (picked up automatically).
+[build]
+  command = "bun run build"
+  publish = "dist"
